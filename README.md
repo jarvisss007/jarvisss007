@@ -21,7 +21,7 @@
 
 ## Production work (private code)
 
-Since early 2026 I have been the sole technical person inside a Southern California drayage carrier, building its operating stack end to end. Requirements come from dispatchers during the working day, and the software has to hold up in the same office that week.
+Since February 2026 I have been the forward deployed engineer, and the sole technical person, inside a Southern California drayage carrier, building its operating stack end to end. Requirements come from dispatchers during the working day, and the software has to hold up in the same office that week.
 
 - **Dispatch automation platform.** 47,000+ lines of Python across 226 modules, 72 test suites in CI. Broker emails are classified, matched to loads on the live dispatch board, and answered with drafts a human approves. The code has no auto-send scope.
 - **Driver channel and documents.** WhatsApp driver messaging, mobile proof-of-delivery upload, automatic detention claims, and rate-confirmation extraction with an LLM fallback for scanned PDFs.
